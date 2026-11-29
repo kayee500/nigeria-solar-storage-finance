@@ -8,6 +8,7 @@ python3 src/sizing_and_grid.py       # clinic sizing and grid-hours tests
 python3 src/sensitivity.py           # Lagos shop sensitivity tests
 python3 src/sensitivity_nine.py      # robustness tests, nine cases
 python3 src/local_prices.py          # local installed prices, Kano and Port Harcourt
+python3 src/appliance_cases.py        # appliance-based load profiles
 python3 src/grid_curve.py            # value and risk against grid hours, Lagos
 python3 src/emissions.py             # emissions avoided
 python3 src/survey_shop.py           # survey-based small shop

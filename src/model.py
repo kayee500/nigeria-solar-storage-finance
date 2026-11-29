@@ -43,6 +43,7 @@ class Firm:
     grid_hours: float = 16.0     # Band B minimum supply per day
     tariff_ngn: float = 62.48    # Band B non-MD tariff, NGN/kWh (Ikeja Electric, Nov 2026)
     fuel: str = 'petrol'
+    profile: object = None       # optional (days x 24) array of hourly kW; overrides blocks (appliance-based profiles)
 
     def load_profile(self):
         h = np.arange(24)
@@ -116,6 +117,8 @@ def dispatch(firm, tech, year=2024, seed=1, with_solar=True, keep_backup=True):
     n = len(pv)
     kw24, open24 = firm.load_profile()
     load = np.tile(kw24, n // 24)
+    if firm.profile is not None:
+        load = np.resize(np.asarray(firm.profile).ravel(), n)
     is_open = np.tile(open24, n // 24)
     grid = grid_availability(n // 24, firm.grid_hours, np.random.default_rng(seed))
     if not with_solar:
