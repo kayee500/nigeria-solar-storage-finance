@@ -1,0 +1,29 @@
+city,supplier,package,inv_kva,batt_kwh,pv_kw,price_ngn,brand_tier,vat_stated,source,evidence
+Lagos,Kasot Power,2.5kVA Explorer,2.5,5,1.8,2750000,standard,excl,website,screenshots/kasot_2.5kva_explorer_2026-11-27.jpg
+Lagos,Kasot Power,3.5kVA residential,3.5,5,3.6,3750000,standard,excl,website,screenshots/kasot_residential_packages_2026-11-27.jpg
+Lagos,Kasot Power,5kVA residential,5,10,4.2,5850000,standard,excl,website,screenshots/kasot_residential_packages_2026-11-27.jpg
+Lagos,Kasot Power,10kVA commercial,10,15,4.8,7000000,standard,excl,website,screenshots/kasot_commercial_packages_2026-11-27.jpg
+Lagos,Kasot Power,12kVA commercial,12,15,4.8,7500000,standard,excl,website,screenshots/kasot_commercial_packages_2026-11-27.jpg
+Lagos,Kasot Power,24kVA commercial 3-phase,24,30,14.4,14000000,standard,excl,website,screenshots/kasot_commercial_packages_2026-11-27.jpg
+Kano,Illamab Energy,P1 Basic Backup,1.6,2.56,1.18,1350000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P2 Essential Backup,3.5,3.6,1.77,1750000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P3 Smart Essentials,3.5,5.12,2.36,2650000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P4 Home Comfort,5,5.12,3.1,3250000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P5 Family Backup,6,10,3.72,4250000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P6 Family Solar Plus,6,14.3,4.96,4850000,standard,not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P7 Whole Home,8,16,6.2,6750000,premium (Deye),not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,Illamab Energy,P8 Whole Home Plus,12,29,9.92,10250000,premium (Deye),not stated,website (starting price),screenshots/kano_ph_2026-11-29
+Kano,SolarTrust247,Haisic 4kVA complete,4,8,3.0,2638000,standard,not stated,Facebook post 18 Oct 2026 (installation labour not stated),screenshots/kano_ph_2026-11-29
+Port Harcourt,HakunaSolar,Starter 4kVA (proforma),4,5,3.6,3425000,standard,not stated,proforma invoice,quotes/hakuna_ph_starter_4kva.pdf
+Port Harcourt,HakunaSolar,Basic 6kVA (proforma),6,10,4.8,4780000,standard,not stated,proforma invoice,quotes/hakuna_ph_basic_6kva.pdf
+Port Harcourt,HakunaSolar,Deluxe 8kVA (proforma),8,15,8.68,6720000,standard,not stated,proforma invoice,quotes/hakuna_ph_deluxe_8kva.pdf
+Port Harcourt,HakunaSolar,Premium 12kVA (proforma),12,35,16.8,12514000,standard,not stated,proforma invoice,quotes/hakuna_ph_premium_12kva.pdf
+Port Harcourt,HakunaSolar,Odogwu 16kVA (proforma),16,52.5,21.6,18229000,standard,not stated,proforma invoice,quotes/hakuna_ph_odogwu_16kva.pdf
+Port Harcourt,Jiji seller (Sky Inverter and Solar),10kVA/15kWh/8.64kW full installation,10,15,8.64,6510000,standard,not stated,Jiji listing,screenshots/kano_ph_2026-11-29
+Port Harcourt,Solar World Electric,Deye 5kW + 5kWh + 4x620W,5,5,2.48,4760000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 5kW + 10kWh + 8x620W,5,10,4.96,7220000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 8kW + 12kWh + 8x620W,8,12,4.96,8210000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 10kW + 16kWh + 8x620W,10,16,4.96,9290000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 12kW + 32kWh + 16x620W,12,32,9.92,14660000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 16kW + 32kWh + 20x620W,16,32,12.4,16360000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
+Port Harcourt,Solar World Electric,Deye 20kW 3-phase + 48kWh + 24x620W,20,48,14.88,22510000,premium (Deye),not stated,published price chart (Aug 2026),quotes/solarworld_ph_price_charts_2026.pdf
