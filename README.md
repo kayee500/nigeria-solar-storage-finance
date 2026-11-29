@@ -47,6 +47,13 @@ Results are written to `results/` and figures to `figures/`. A full run takes a 
 | Enterprise Survey, Nigeria 2025, firm-level file | World Bank Enterprise Surveys | **No** (licence does not allow redistribution; free on registration at enterprisesurveys.org; save as `data/raw/es_microdata/Nigeria-2025-full-data.dta`) |
 | PeopleSuN enterprise survey, 2021 | Harvard Dataverse, doi:10.7910/DVN/GTNEJD | **No** (download and place in `data/raw/peoplesun/`) |
 
+## How to cite the code
+
+> John, K. S., et al. (2026). *Solar-plus-storage versus backup generators for Nigerian firms: code and processed
+> results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.[to be added on release]
+
+Please also cite the manuscript if you use this code.
+
 ## Licence
 
 Code: MIT licence. Data remain under the terms of their original publishers.

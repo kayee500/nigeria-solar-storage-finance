@@ -1,0 +1,27 @@
+{
+  "title": "Solar-plus-storage versus backup generators for Nigerian firms: code and processed results",
+  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Replacing backup generators with solar-plus-storage in Nigerian firms: Currency risk, the cost of capital and financing design'. The World Bank Enterprise Survey firm-level file and the PeopleSuN survey files are not redistributed; see the README for how to obtain them.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "solar-plus-storage",
+    "backup generators",
+    "cost of capital",
+    "currency risk",
+    "pay-as-you-go",
+    "Nigeria",
+    "Monte Carlo"
+  ],
+  "creators": [
+    {
+      "name": "John, Kayode Solomon",
+      "affiliation": "Independent researcher, Sweden",
+      "orcid": "0009-0002-6413-8554"
+    },
+    {
+      "name": "Biala, Musa Ilias",
+      "affiliation": "Kwara State University"
+    }
+  ]
+}
