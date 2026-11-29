@@ -1,6 +1,6 @@
 {
   "title": "Solar-plus-storage versus backup generators for Nigerian firms: code and processed results",
-  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Replacing backup generators with solar-plus-storage in Nigerian firms: Currency risk, the cost of capital and financing design'. The World Bank Enterprise Survey firm-level file and the PeopleSuN survey files are not redistributed; see the README for how to obtain them.",
+  "description": "Python code and processed results that reproduce every number, table and figure in the manuscript 'Priced in dollars, paid in naira: Currency risk, the cost of capital and solar-plus-storage for Nigerian firms after fuel subsidy removal'. The World Bank Enterprise Survey firm-level file and the PeopleSuN survey files are not redistributed; see the README for how to obtain them.",
   "upload_type": "software",
   "version": "1.0.0",
   "license": "MIT",
