@@ -1,7 +1,7 @@
 # Solar-plus-storage versus backup generators for Nigerian firms
 
-Code and data for the paper *Replacing backup generators with solar-plus-storage in Nigerian firms:
-Currency risk, the cost of capital and financing design* (John et al., manuscript in preparation).
+Code and data for the paper *Priced in dollars, paid in naira: Currency risk, the cost of capital and
+solar-plus-storage for Nigerian firms after fuel subsidy removal* (John et al., manuscript submitted).
 
 The model compares a firm that runs a petrol or diesel generator when the grid is off with the same
 firm after it installs a solar-plus-storage package. It covers a small shop, a clinic and a
