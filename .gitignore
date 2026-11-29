@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Licensed or third-party files that are not redistributed (see README)
+data/raw/es_microdata/
+data/raw/peoplesun/*
+!data/raw/peoplesun/README.md
+data/raw/benchmarks/
+data/raw/nerc/*.pdf
+data/raw/nerc/lagos/*.pdf
+data/raw/nerc/lagos/*.png
+data/raw/nerc/lagos/*.jpg
+data/raw/prices/screenshots/
+data/raw/damodaran/*.pdf
+data/raw/worldbank_es/*.pdf
+# manuscript drafts are kept out of the public repository
+paper/

@@ -1,0 +1,42 @@
+April 2026, for final recovery over a period of 9 months (May - December
+2026).
+
+10. Summary of Underlying Assumptions and Results
+
+Table 1 below presents the summary of the review indices adopted in this
+Order.
+
+Table - 1: Key Revenue Requirement Review Indices/Assumptions for PHED
+
+Parameter Unit on 8 a Ae,
+Loss Target % 16.67% | 16.67% | 16.67%
+Nigerian Inflation % 15.9% | 15.9% | 15.4%
+
+US Inflation % 4.2% 3.5% 3.4%
+Exchange Rate 8/S 1379.1 1389.1 | 1369.5
+
+Gas Supply and Transportation Cost | $/MMBTU| 3.39 3.39 3.39
+
+Transmission Loss Factor % 7.00% | 7.00% | 7.00%
+
+Energy Delivered to DisCo GWh/Year| 2,603 2,603 2,603
+
+Energy Delivered to DisCo MWh/h 297 297 297
+
+Generation Cost /kWh 101.2 101.8 100.3
+
+Transmission & Admin Cost and TIF | /kWh 13.6 13.6 13.6
+
+Cost-Reflective Tariff 8/kWh 182.2 182.8 181.0
+
+Allowed Tariff 8/kWh 123.8 123.8 123.8
+
+Monthly Tariff Shortfall (Subsidy) | Million | 10,544 | 10,664 | 10,323
+
+11. PHED’s Remittance Obligation
+
+Pursuant to the Federal Government's commitment to fund the revenue gap
+arising from the difference between costreflective tariffs approved by the
+Commission and the allowed recovery during the transition to cost-reflective
+tariffs, PHED shall settle its market invoices under the DisCo Remittance
+Obligation thresholds as provided in Table 2.

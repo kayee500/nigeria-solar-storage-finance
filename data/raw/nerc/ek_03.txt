@@ -1,0 +1,38 @@
+9. Carrying Forward of Over/Under Recovery of 2025 Revenue
+
+Pursuant to the retroactive review of the 2025 revenue requirement for EKEDP
+in April 2026, following the availability of the final market data and actual
+macroeconomic indices estimate for 2025, the Commission approved the carrying
+forward of the over- or under-recovery of 2025 revenue, effective in April 2026, for
+final recovery over a period of 9 months (May - December 2026).
+
+10. Summary of Underlying Assumptions and Results
+
+Table 1 below presents the summary of the review indices adopted in this Order.
+
+Table - 1: Key Revenue Requirement Review Indices/Assumptions for EKEDP
+
+Parameter Unit Jul Aug Sep
+2026 | 2026 | 2026
+Loss Target % 14.19% | 14.19% | 14.19%
+Nigerian Inflation % 15.93% | 15.91% | 15.43%
+US Inflation % 4.20% | 3.50% | 3.4%
+Exchange Rate N/S 1,379 | 1,389 |1369.48
+Gas Supply and Transportation Cost |S$/MMBTU| 3.39 3.39 3.39
+Transmission Loss Factor % 7.00% | 7.00% | 7.00%
+Energy Delivered to DisCo GWh/Year| 4,719 | 4,719 | 4,719
+Energy Delivered to DisCo MWh/h 539 539 539
+Generation Cost &/kWh_ | 101.24 | 101.77 | 100.30
+Transmission & Admin Cost and TIF 8/kWh 13.64 | 13.64 | 13.62
+Cost-Reflective Tariff /kWh_ | 177.08 | 177.74 | 175.87
+Allowed Tariff §/kWh 140.8 | 140.8 | 140.8
+
+Monthly Tariff Shortfall (Subsidy) W’ Million | 12,237 | 12,460 | 11,830
+
+11. _ EKEDP’s Remittance Obligation
+
+Pursuant to the Federal Government's commitment to fund the revenue gap
+arising from the difference between costreflective tariffs approved by the
+Commission and the allowed recovery during the transition to costreflective tariffs,
+EKEDP shall settle its market invoices under the DisCo Remittance Obligation
+thresholds as provided in Table 2

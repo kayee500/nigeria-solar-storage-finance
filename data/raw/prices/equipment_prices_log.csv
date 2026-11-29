@@ -1,0 +1,265 @@
+date_recorded,item_type,brand_model,capacity,unit,list_price_ngn,sale_price_ngn,seller,platform,evidence,notes
+2026-11-27,Solar panel,Jinko 450W mono 24/36/48V,450,W,115000,72006,Jumia listing,Jumia,screenshots/jumia_jinko450_2026-11-27.jpg,Black Friday flash sale -37%; 42 ratings
+2026-11-27,Solar panel,Halfcut monocrystalline 550W,550,W,225000,143900,PHABULOUX,Konga,screenshots/konga_550w_search_2026-11-27.jpg,Black Friday -36%
+2026-11-27,Solar panel,Halfcut monocrystalline 45V 550W,550,W,190000,149000,PHABULOUX,Konga,screenshots/konga_550w_search_2026-11-27.jpg,Black Friday -22%
+2026-11-27,Solar panel,Monocrystalline 550W,550,W,195000,195000,DUA Energy,Konga,screenshots/konga_550w_search_2026-11-27.jpg,No discount shown
+2026-11-27,Solar panel,Bifacial mono 550W,550,W,177000,155000,PHABULOUX,Konga,screenshots/konga_550w_search_2026-11-27.jpg,Black Friday -12%
+2026-11-27,Solar panel,Africell monocrystalline (2 pcs),1100,W,350000,350000,DUA Energy,Konga,screenshots/konga_550w_search_2026-11-27.jpg,Price is for 2 panels; wattage per panel assumed 550W from search; confirm on listing
+2026-11-27,Inverter,Growatt SPF6000ES hybrid 6kVA,6,kVA,590000,530000,Sponsored listing,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Sponsored; -10%
+2026-11-27,Inverter,Growatt hybrid 6kVA 48V,6,kVA,590000,530000,Sponsored listing,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Sponsored; -10%
+2026-11-27,Inverter,Pure sine wave hybrid 2kVA/1.6kW,2,kVA,370500,295000,Sponsored listing,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Brand unclear (Litdarv?); -20%
+2026-11-27,Inverter,Felicity Solar hybrid 10kVA 48V,10,kVA,1100000,1100000,Ebun solar,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Felicity hybrid 10kVA 48V,10,kVA,1600000,1600000,zenox,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Pure sine wave inverter 10kVA 48V (Felicity image),10,kVA,1200000,1200000,zenox,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Hybrid not stated in title
+2026-11-27,Inverter,Felicity pure sine wave 10kVA 48V,10,kVA,995000,995000,Ebun solar,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Felicity pure sine wave 10kVA 48V,10,kVA,1900000,1290000,PHABULOUX,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Black Friday -32%
+2026-11-27,Inverter,Afriipower pure sine wave 10kVA,10,kVA,2800000,2800000,Avena Security,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Heavy transformer-type unit; outlier candidate
+2026-11-27,Inverter,Afriipower pure sine wave 10kVA,10,kVA,3000000,3000000,Avena Security,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Transformer-type; outlier candidate
+2026-11-27,Inverter,Afriipower pure sine wave solar inverter 10kVA,10,kVA,3000000,3000000,GraceArena,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Transformer-type; outlier candidate
+2026-11-27,Inverter,Transformer-based inverter 10kVA 192V,10,kVA,850000,850000,Zagus Power,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,High-voltage transformer type
+2026-11-27,Inverter,Blue Power hybrid 10kVA 48V,10,kVA,1150000,1150000,Jumia seller,Jumia,screenshots/jumia_10kva_inverter_2026-11-27.jpg,Low stock
+2026-11-27,Inverter,Blue Power hybrid 10kVA 48V (generic listing),10,kVA,1155000,1097250,Jumia seller,Jumia,screenshots/jumia_10kva_inverter_2026-11-27.jpg,-5%
+2026-11-27,Inverter,Haisic hybrid 15kVA 48V,15,kVA,1250000,1150000,Jumia seller,Jumia,screenshots/jumia_15kva_inverter_2026-11-27.jpg,-8%; low stock
+2026-11-27,Inverter,Haisic hybrid 15kVA 48V,15,kVA,1300000,1140000,Jumia seller,Jumia,screenshots/jumia_15kva_inverter_2026-11-27.jpg,-12%
+2026-11-27,Inverter,Haisic solar charge inverter 15kVA,15,kVA,1500000,1350000,Jumia seller,Jumia,screenshots/jumia_15kva_inverter_2026-11-27.jpg,-10%
+2026-11-27,Inverter,itel Energy hybrid 12kVA,12,kVA,1285000,1285000,WHOLESALE PHONES,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,itel Energy hybrid solar inverter 12kVA,12,kVA,1490000,1490000,DUA Energy,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Luxsun hybrid 12kVA 48V,12,kVA,1410000,1355000,Patrick Global nig ltd,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,-4%
+2026-11-27,Inverter,Luxsun hybrid 12kVA 48V,12,kVA,1465000,1465000,DUA Energy,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Cworth Energy hybrid 12kVA 48V,12,kVA,1450000,1450000,DUA Energy,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,
+2026-11-27,Inverter,Felicity Solar hybrid 12kVA 48V,12,kVA,955000,955000,Ebun solar,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,2 reviews (5 stars)
+2026-11-27,Inverter,Felicity Solar hybrid 12kVA 48V,12,kVA,1400000,1400000,DUA Energy,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,
+2026-11-27,Complete kit,Afripower 10kVA 120V inverter system with batteries and panels,10,kVA,6500000,6500000,GraceArena,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Kit contents not visible in screenshot; check listing
+2026-11-27,Complete kit,Afripower 10kVA 120V inverter system with batteries and panels,10,kVA,8000000,8000000,GraceArena,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Kit contents not visible; check listing
+2026-11-27,Complete kit,Afripower 10kVA 120V inverter system with batteries,10,kVA,6450000,6450000,GraceArena,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Kit contents not visible; check listing
+2026-11-27,Complete kit,Afripower 10kVA 120V inverter system with batteries,10,kVA,4650000,4650000,GraceArena,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Kit contents not visible; check listing
+2026-11-27,Complete kit,Afripower 10kVA 120V inverter system with batteries,10,kVA,4650000,4650000,Avena Security,Konga,screenshots/konga_10kva_inverter_2026-11-27.jpg,Kit contents not visible; check listing
+2026-11-27,Petrol generator,Kemage silent portable inverter generator (about 8.5 to 9 kW shown on image),9,kW,3600000,2850000,Perfect Buy Nigeria,Konga,screenshots/konga_12kva_inverter_2026-11-27.jpg,Capacity read from product image; confirm; -21%
+2026-11-27,Inverter,Prag pure sine wave 7.5kVA 48V,7.5,kVA,1425000,1425000,Sponsored listing,Konga,screenshots/batch2_01_d6277d93.jpg,Sponsored
+2026-11-27,Inverter,iPower Infiniti 5kVA,5,kVA,2217800,922000,Konga-ZX,Konga,screenshots/batch2_01_d6277d93.jpg,-58%; list price looks inflated
+2026-11-27,Inverter,iPowerPlus iPower Infiniti 5kVA,5,kVA,920348,797872,Konga,Konga,screenshots/batch2_01_d6277d93.jpg,-13%
+2026-11-27,Inverter,Felicity Solar hybrid 5kVA 48V,5,kVA,975000,975000,DUA Energy,Konga,screenshots/batch2_01_d6277d93.jpg,
+2026-11-27,Inverter,Felicity hybrid inverter with inbuilt 6000W MPPT,5,kVA,604000,568700,PHABULOUX,Konga,screenshots/batch2_01_d6277d93.jpg,Size assumed 5kVA from search; confirm
+2026-11-27,Inverter,Felicity Solar hybrid inverter with inbuilt MPPT,5,kVA,850000,850000,Ebun solar,Konga,screenshots/batch2_01_d6277d93.jpg,Size assumed 5kVA from search; confirm
+2026-11-27,Inverter,Solar inverter 5kVA,5,kVA,880000,880000,DE-HECTOR,Konga,screenshots/batch2_01_d6277d93.jpg,Brand not shown
+2026-11-27,Inverter,Trulight 5kVA inverter,5,kVA,559000,559000,Trulight Renewables,Konga,screenshots/batch2_01_d6277d93.jpg,
+2026-11-27,Inverter,Afripower pure sine wave 5kVA,5,kVA,920000,920000,GraceArena,Konga,screenshots/batch2_02_bead0dff.jpg,Transformer-type
+2026-11-27,Inverter,iPowerPlus iPower Infiniti 5kVA 48V,5,kVA,1115000,1115000,Pacenga limited,Konga,screenshots/batch2_02_bead0dff.jpg,
+2026-11-27,Inverter,Sunergy 5kVA 48V smart solar inverter,5,kVA,400000,400000,SAMMY-YOUNG,Konga,screenshots/batch2_02_bead0dff.jpg,
+2026-11-27,Inverter,Felicity pure sine wave 5kVA 48V,5,kVA,630000,630000,zenox,Konga,screenshots/batch2_02_bead0dff.jpg,
+2026-11-27,Inverter,Felicity pure sine wave 5kVA 48V,5,kVA,790000,758000,PHABULOUX,Konga,screenshots/batch2_02_bead0dff.jpg,-4%
+2026-11-27,Inverter,Felicity pure sine wave 5kVA 48V,5,kVA,575000,575000,Ebun solar,Konga,screenshots/batch2_02_bead0dff.jpg,
+2026-11-27,Inverter,Afripower pure sine wave 5kVA 48V,5,kVA,920000,920000,Avena Security,Konga,screenshots/batch2_02_bead0dff.jpg,Transformer-type
+2026-11-27,Inverter,Felicity Solar hybrid 5kVA 48V (generic listing),5,kVA,1000000,960997,Jumia seller,Jumia,screenshots/batch2_03_dcfa802f.jpg,-4%
+2026-11-27,Inverter,Xtrapower 5kVA (4kW) hybrid low frequency,5,kVA,700000,700000,Jumia seller,Jumia,screenshots/batch2_03_dcfa802f.jpg,Low-frequency type
+2026-11-27,Inverter,MUST 5kVA 48V hybrid,5,kVA,960000,960000,Jumia seller,Jumia,screenshots/batch2_03_dcfa802f.jpg,
+2026-11-27,Inverter,Hiconic 5kVA hybrid with MPPT,5,kVA,400000,400000,Jumia seller,Jumia,screenshots/batch2_04_11ee6477.jpg,
+2026-11-27,Inverter,PowMr 3.5kVA 24V hybrid,3.5,kVA,385920,328080,Jumia seller,Jumia,screenshots/batch2_05_56d6a02d.jpg,-15%
+2026-11-27,Inverter,InfiniSolar 3.5kVA 24V hybrid (generic listing),3.5,kVA,1000000,785200,Jumia seller,Jumia,screenshots/batch2_05_56d6a02d.jpg,-21%; high for size
+2026-11-27,Inverter,Cworth Energy 4kVA 24V CE-H4K hybrid,4,kVA,650000,474050,Jumia seller,Jumia,screenshots/batch2_06_2cd1edfc.jpg,-27%
+2026-11-27,Inverter,Yohako 3.5kVA 24V MPPT hybrid,3.5,kVA,490000,435000,Jumia seller,Jumia,screenshots/batch2_06_2cd1edfc.jpg,-11%
+2026-11-27,Inverter,Sako 3.5kVA 24V off-grid hybrid,3.5,kVA,436000,436000,DUA Energy,Konga,screenshots/batch2_07_6b550355.jpg,
+2026-11-27,Inverter,Pure sine wave inverter 3.5kVA 24V (Felicity image),3.5,kVA,480000,480000,zenox,Konga,screenshots/batch2_07_6b550355.jpg,
+2026-11-27,Inverter,Felicity pure sine wave 3.5kVA 24V,3.5,kVA,365000,365000,Ebun solar,Konga,screenshots/batch2_07_6b550355.jpg,
+2026-11-27,Inverter,3.5kVA 24V inverter,3.5,kVA,299000,299000,Simtech,Konga,screenshots/batch2_07_6b550355.jpg,Brand not shown
+2026-11-27,Inverter,Blue Gate 3.5kVA inverter,3.5,kVA,675990,675990,COMRADE IDEAL,Konga,screenshots/batch2_08_b2379b16.jpg,Transformer-type look
+2026-11-27,Inverter,Afripower 3.5kVA 48V inverter,3.5,kVA,580000,580000,GraceArena,Konga,screenshots/batch2_08_b2379b16.jpg,Transformer-type
+2026-11-27,Inverter,Afripower 3.5kVA 48V inverter,3.5,kVA,580000,580000,Avena Security,Konga,screenshots/batch2_08_b2379b16.jpg,Transformer-type
+2026-11-27,Inverter,Sunergy 3.5kVA 24V smart solar inverter,3.5,kVA,315000,315000,SAMMY-YOUNG,Konga,screenshots/batch2_08_b2379b16.jpg,
+2026-11-27,Inverter,RE 3.5kVA 24V pure sine with inbuilt (truncated),3.5,kVA,1990000,1449000,PHABULOUX,Konga,screenshots/batch2_08_b2379b16.jpg,May include battery; outlier candidate
+2026-11-27,Lithium battery,Sako lithium 25.6V 200Ah,5.12,kWh,1350000,1350000,DUA Energy,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Sako lithium 51.2V 200Ah (title says 5kWh),5,kWh,1350000,1350000,DUA Energy,Konga,screenshots/batch2_09_a58eaa6e.jpg,51.2V x 200Ah is 10.2kWh; title says 5kWh; confirm
+2026-11-27,Lithium battery,Cworth LiFePO4 5kWh 48V,5,kWh,1210000,1185000,Patrick Global nig ltd,Konga,screenshots/batch2_09_a58eaa6e.jpg,-2%
+2026-11-27,Lithium battery,Cworth LiFePO4 5kWh 48V,5,kWh,1220000,1220000,DUA Energy,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Cworth LiFePO4 5kWh 48V,5,kWh,1370000,1370000,zenox,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Pattern 51.2V 100Ah lithium,5,kWh,950000,950000,Ebun solar,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Pattern 24V 200Ah lithium,5,kWh,950000,950000,Ebun solar,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Felicity LiFePO4 5kWh 48V,5,kWh,1400000,1400000,zenox,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Lithium ion 51.2V 100Ah (Felicity image),5,kWh,1150000,1150000,Ebun solar,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Felicity lithium ion 48V 100Ah,5,kWh,1338000,1290000,PHABULOUX,Konga,screenshots/batch2_09_a58eaa6e.jpg,1 review
+2026-11-27,Lithium battery,Felicity lithium 48V 100Ah,5,kWh,1399999,1289000,PHABULOUX,Konga,screenshots/batch2_09_a58eaa6e.jpg,-8%
+2026-11-27,Lithium battery,Felicity lithium ion 48V 100Ah,5,kWh,1150000,1150000,Ebun solar,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Growatt 51.2V 100Ah lithium ion,5,kWh,1100000,1100000,Ebun solar,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Felicity Solar 51.2V 100Ah lithium ion,5,kWh,1550000,1300000,DUA Energy,Konga,screenshots/batch2_09_a58eaa6e.jpg,-16%
+2026-11-27,Lithium battery,Lithium ion 51.2V 100Ah durable (brand unclear),5,kWh,1290000,1290000,Perfect Buy Nigeria,Konga,screenshots/batch2_09_a58eaa6e.jpg,
+2026-11-27,Lithium battery,Felicity Solar 24V 200Ah LiFePO4,5,kWh,2000000,1450000,Jumia seller,Jumia,screenshots/batch2_10_43e4a345.jpg,-28%
+2026-11-27,Lithium battery,Deye 5kWh 48V lithium,5,kWh,1850000,1200000,Jumia seller,Jumia,screenshots/batch2_10_43e4a345.jpg,-35%; low stock
+2026-11-27,Lithium battery,Ecolion 51.2V 100Ah LiFePO4,5,kWh,1400000,1000000,Jumia seller,Jumia,screenshots/batch2_10_43e4a345.jpg,"Price ""from""; variants; -29%"
+2026-11-27,Lithium battery,Deye 51.2V 100Ah LiFePO4,5,kWh,1500000,1135000,Jumia seller,Jumia,screenshots/batch2_11_0a4c7998.jpg,-24%; low stock
+2026-11-27,Lithium battery,Deye 5kWh 48V lithium,5,kWh,1700000,1700000,Jumia seller,Jumia,screenshots/batch2_11_0a4c7998.jpg,Low stock
+2026-11-27,Lithium battery,Felicity 48V 100Ah lithium (generic listing),5,kWh,2400000,2400000,Jumia seller,Jumia,screenshots/batch2_12_a65da7ce.jpg,Outlier candidate
+2026-11-27,Lithium battery,Luxsun 51.2V lithium,5,kWh,1500000,1200000,Jumia seller,Jumia,screenshots/batch2_12_a65da7ce.jpg,-20%
+2026-11-27,Complete kit,Felicity all-in-one 5kVA 48V inverter + 5kWh lithium battery,5,kVA,1850000,1650000,Jumia seller,Jumia,screenshots/batch2_12_a65da7ce.jpg,Inverter and battery in one unit; -11%
+2026-11-27,Petrol generator,Sumec Firman ECO4990ES 3.4kVA,3.4,kVA,560000,499000,Jumia seller,Jumia,screenshots/batch2_13_b25a1898.jpg,-11%
+2026-11-27,Petrol generator,Sumec Firman SPG4000E2 3.3kVA,3.3,kVA,530000,487000,Jumia seller,Jumia,screenshots/batch2_13_b25a1898.jpg,-8%; 1 review
+2026-11-27,Petrol generator,Elepaq Constant 3.5kVA manual start,3.5,kVA,420258,150000,Zelox Technology,Konga,screenshots/batch2_07_6b550355.jpg,-64%; sale price looks unrealistic
+2026-11-27,Petrol generator,Corolla 3.5kVA manual start,3.5,kVA,340000,285000,Perfect Buy Nigeria,Konga,screenshots/batch2_08_b2379b16.jpg,-16%
+2026-11-27,Petrol generator,Maxi 3.5kVA key start,3.5,kVA,720000,588000,Globalintence,Konga,screenshots/batch2_08_b2379b16.jpg,-18%
+2026-11-27,Petrol generator,Parsun 3.5kVA manual start,3.5,kVA,480000,375880,HIGH TECH,Konga,screenshots/batch2_08_b2379b16.jpg,-22%; 1 review
+2026-11-27,Petrol generator,Parsun 3.5kVA manual start,3.5,kVA,450000,380700,Generator Plaza,Konga,screenshots/batch2_08_b2379b16.jpg,-15%
+2026-11-27,Petrol generator,Elepaq 3.5kVA long coil manual start,3.5,kVA,390000,390000,Darling ventures,Konga,screenshots/batch2_08_b2379b16.jpg,
+2026-11-27,Petrol generator,Lutian 3.5kVA ecological series,3.5,kVA,899000,890000,LIQUID MALL,Konga,screenshots/batch2_08_b2379b16.jpg,-1%
+2026-11-27,Petrol generator,Parsun 3.5kVA manual start,3.5,kVA,480000,374500,Perfect Buy Nigeria,Konga,screenshots/batch2_08_b2379b16.jpg,-22%
+2026-11-27,Petrol generator,Sumec Firman 6.5kVA key start,6.5,kVA,820000,820000,Elite King Limited,Konga,screenshots/batch2_14_9a2d5fb0.jpg,
+2026-11-27,Petrol generator,Sumec Firman 5.5kVA key start,5.5,kVA,740000,740000,Elite King Limited,Konga,screenshots/batch2_14_9a2d5fb0.jpg,
+2026-11-27,Petrol generator,Sumec Firman 7.5kVA,7.5,kVA,1250000,920000,HIGH TECH,Konga,screenshots/batch2_14_9a2d5fb0.jpg,-26%
+2026-11-27,Petrol generator,Sumec Firman 7.5kVA ECO10990ES,7.5,kVA,1200000,928900,Generator Plaza,Konga,screenshots/batch2_14_9a2d5fb0.jpg,-23%
+2026-11-27,Petrol generator,Sumec Firman high performance 8.5kVA,8.5,kVA,3500000,2450000,Perfect Buy Nigeria,Konga,screenshots/batch2_14_9a2d5fb0.jpg,-30%; likely soundproof
+2026-11-27,Petrol generator,Lutian 15kVA electric start gasoline,15,kVA,1300000,935777,Generator Plaza,Konga,screenshots/batch2_15_bb1d7576.jpg,-28%; petrol; size from title
+2026-11-27,Petrol generator,Lutian professional generator with remote (LT12990E),15,kVA,850000,850000,MACKSONIC,Konga,screenshots/batch2_15_bb1d7576.jpg,Size from 15kVA search title; confirm
+2026-11-27,Diesel generator,Perkins 15kVA soundproof diesel,15,kVA,7500000,7500000,Omas appliances,Konga,screenshots/batch2_15_bb1d7576.jpg,
+2026-11-27,Diesel generator,Perkins 15kVA diesel P15,15,kVA,8300000,8300000,Zit,zit.ng,screenshots/batch2_16_ec99569b.jpg,"Prime/standby 15kVA, 1500 rpm"
+2026-11-27,Diesel generator,Perkins UK 20kVA diesel soundproof (404D-22TAG engine),20,kVA,11700000,9300000,Zit,zit.ng,screenshots/batch2_17_ff84d44f.jpg,Black Friday -21%; 3-phase
+2026-11-27,Installed package,"Leaf Solar Standard Lithium Power: 5kVA hybrid + 10kWh lithium + 3,300W panels, installed",5,kVA,6000000,6000000,Leaf Solar (Ibadan),leafsolar.ng,screenshots/leafsolar_5kva_package_2026-11-27.jpg,"Includes accessories, protective devices and installation; 5-year warranty; VAT status not stated"
+2026-11-27,Installed package,"Kasot Power 2.5kVA hybrid + 5kWh LiFePO4 + 3x600W (1,800W) panels, installed",2.5,kVA,2750000,2750000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_2.5kva_explorer_2026-11-27.jpg,Lagos installation; VAT exclusive; 2-year battery warranty; up to 8 kWh/day
+2026-11-27,Installed package,"Kasot Power 3.5kVA hybrid + 5kWh LiFePO4 + 6x600W (3,600W) panels, installed",3.5,kVA,3750000,3750000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_residential_packages_2026-11-27.jpg,Lagos installation; VAT exclusive; up to 12 kWh/day
+2026-11-27,Installed package,"Kasot Power 5kVA hybrid + 10kWh LiFePO4 + 7x600W (4,200W) panels, installed",5,kVA,5850000,5850000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_residential_packages_2026-11-27.jpg,Lagos installation; VAT exclusive; up to 20 kWh/day
+2026-11-27,Diesel generator,Perkins 20kVA soundproof set,20,kVA,6000000,6000000,Jiji seller (Jigawa),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Super silent Perkins 20kVA soundproof,20,kVA,6500000,6500000,Jiji seller (Edo),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Brand new Perkins 20kVA diesel,20,kVA,3900000,3900000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mikano 20kVA (refurbished),20,kVA,4500000,4500000,Jiji seller (Lagos Isolo),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel soundproof,20,kVA,6700000,6700000,Jiji seller (Kano),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel soundproof,20,kVA,5800000,5800000,Jiji seller (Jigawa),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Original Perkins 20kVA soundproof,20,kVA,2950000,2950000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA super silent,20,kVA,5400000,5400000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mantrac CAT 20kVA soundproof,20,kVA,3200000,3200000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,6600000,6600000,Jiji seller (Plateau),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA super silent,20,kVA,5800000,5800000,Jiji seller (Jigawa),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Denyo 20kVA Japan tokunbo soundproof,20,kVA,3000000,3000000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof power generator,20,kVA,5800000,5800000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_02_c78246fa.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof diesel,20,kVA,5900000,5900000,Jiji seller (Edo),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mantrac (Perkins) 20kVA,20,kVA,3300000,3300000,Jiji seller (Lagos Oshodi),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: used; asking price
+2026-11-27,Diesel generator,20kVA diesel soundproof (Perkins),20,kVA,6600000,6600000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,CAT 20kVA working perfectly (refurbished),20,kVA,4000000,4000000,Jiji seller (Lagos Isolo),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Standard white soundproof Perkins 20kVA,20,kVA,5300000,5300000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mikano 20kVA Perkins,20,kVA,4000000,4000000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_03_246cdeeb.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel soundproof,20,kVA,6050000,6050000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Jubaili Bros 20kVA UK used,20,kVA,3300000,3300000,Jiji seller (Lagos Isolo),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: used; asking price
+2026-11-27,Diesel generator,FG Wilson 20kVA UK used,20,kVA,3400000,3400000,Jiji seller (Lagos Isolo),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: used; asking price
+2026-11-27,Diesel generator,International 20kVA Perkins soundproof,20,kVA,5100000,5100000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,JMG soundproof P22-20kVA,20,kVA,10000000,10000000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Original Perkins 20kVA soundproof,20,kVA,5100000,5100000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,7900000,7900000,Jiji seller (Delta),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins Mikano 20kVA soundproof,20,kVA,2800000,2800000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_04_91f597db.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Quality Perkins 20kVA soundproof (England),20,kVA,9200000,9200000,Jiji seller (Lagos Amuwo-Odofin),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins noiseless 20kVA,20,kVA,6250000,6250000,Jiji seller (Lagos Magodo),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins England 20kVA soundproof,20,kVA,6300000,6300000,Jiji seller (Akwa Ibom),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,5000000,5000000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Good quality Perkins 20kVA soundproof,20,kVA,3400000,3400000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Original SP-20kVA Stamford Perkins,20,kVA,5350000,5350000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA low fuel (404D-22G),20,kVA,4500000,4500000,Jiji seller (Lagos Agboyi),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Ultra silent Perkins 20kVA,20,kVA,5100000,5100000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,20kVA England soundproof (Perkins),20,kVA,5500000,5500000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Kirloskar 20kVA tokunbo,20,kVA,2700000,2700000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel soundproof,20,kVA,6250000,6250000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_05_ad0cbcdf.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Denyo 20kVA diesel soundproof,20,kVA,5500000,5500000,Jiji seller (Rivers Port Harcourt),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mikano 20kVA UK used,20,kVA,3550000,3550000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA sound proof,20,kVA,6000000,6000000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,New arrival Perkins 20kVA soundproof,20,kVA,6500000,6500000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mikano Perkins 20kVA super silent,20,kVA,3300000,3300000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: used; asking price
+2026-11-27,Diesel generator,20kVA 400 series tokunbo,20,kVA,2500000,2500000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_06_df705b04.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Denyo 20kVA Japan,20,kVA,3800000,3800000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins SP20kVA soundproof,20,kVA,5800000,5800000,Jiji seller (Abia),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel,20,kVA,5600000,5600000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,6500000,6500000,Jiji seller (Kogi),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins Mikano 20kVA,20,kVA,2500000,2500000,Jiji seller (Lagos Abule Egba),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,5800000,5800000,Jiji seller (Rivers),Jiji,screenshots/jiji_gen_07_c3195cd4.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA industrial soundproof,20,kVA,4700000,4700000,Jiji seller (Lagos Surulere),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA diesel soundproof set,20,kVA,5600000,5600000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA pure copper,20,kVA,6000000,6000000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 20kVA soundproof,20,kVA,5300000,5300000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,FG Wilson 20kVA Perkins,20,kVA,4200000,4200000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA SP,20,kVA,5500000,5500000,Jiji seller (Jigawa),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Skypower 20kVA silent diesel,20,kVA,2300000,2300000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins SP20kVA soundproof,20,kVA,6000000,6000000,Jiji seller (Imo),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Denyo 20kVA Japan tokunbo,20,kVA,4500000,4500000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 20kVA ultra silent,20,kVA,4700000,4700000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_08_97b5bfc9.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Retech 15kVA diesel,15,kVA,2600000,2600000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Honda 15kVA diesel key start,15,kVA,1700000,1700000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof 3-phase,15,kVA,1685000,1685000,Jiji seller (Delta),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,SP-15kVA Perkins (listing says single-cylinder air-cooled),15,kVA,1550000,1550000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA diesel,15,kVA,1380000,1380000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof 3-phase,15,kVA,3000000,3000000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4500000,4500000,Jiji seller (Lagos Ogba),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA diesel,15,kVA,1600000,1600000,Jiji seller (Imo),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,3000000,3000000,Jiji seller (Lagos Apapa),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins soundproof 15kVA (single phase),15,kVA,1280000,1280000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,1380000,1380000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_10_e0a3c072.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA SP-15 heavy load,15,kVA,4400000,4400000,Jiji seller (Lagos Ogba),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA low noise,15,kVA,2100000,2100000,Jiji seller (Lagos Ojota),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA with warranty,15,kVA,4200000,4200000,Jiji seller (Lagos Ogba),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Yamaha 15kVA diesel,15,kVA,1950000,1950000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Yamaha 15kVA soundproof,15,kVA,2100000,2100000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Yamaha EDL15000SE,15,kVA,1350000,1350000,Jiji seller (Osun),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4300000,4300000,Jiji seller (Lagos Agege),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,1550000,1550000,Jiji seller (Lagos Ikorodu),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA 3-phase,15,kVA,2350000,2350000,Jiji seller (Lagos Amuwo-Odofin),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Yamaha 15kVA diesel,15,kVA,1950000,1950000,Jiji seller (Unknown),Jiji,screenshots/jiji_gen_11_f96401fc.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA SP-15,15,kVA,4400000,4400000,Jiji seller (Lagos Yaba),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA rugged,15,kVA,1430000,1430000,Jiji seller (Lagos Yaba),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,1400000,1400000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent,15,kVA,1370000,1370000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Fireman 15kVA diesel,15,kVA,1380000,1380000,Jiji seller (Lagos Badagry),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof set,15,kVA,4500000,4500000,Jiji seller (Lagos Mushin),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,1370000,1370000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent,15,kVA,1350000,1350000,Jiji seller (Ogun),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent 3-phase,15,kVA,2100000,2100000,Jiji seller (Ogun),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Honda 15kVA diesel,15,kVA,1850000,1850000,Jiji seller (Lagos),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,15kVA diesel soundproof,15,kVA,1500000,1500000,Jiji seller (Unknown),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA industrial soundproof,15,kVA,4300000,4300000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_12_8272c7a7.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Mikano 15kVA soundproof (used 1 month),15,kVA,4500000,4500000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof set,15,kVA,4500000,4500000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Honda 15kVA diesel soundproof,15,kVA,1800000,1800000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Basic diesel 1115 engine + 15kVA coil,15,kVA,1885000,1885000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Skypower basic 1115 + 15kVA alternator,15,kVA,1885000,1885000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,1350000,1350000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA sound proof,15,kVA,1400000,1400000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,6500000,6500000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Jubaili Bros Perkins 15kVA,15,kVA,3500000,3500000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 15kVA SP-15,15,kVA,4400000,4400000,Jiji seller (Lagos Eko Atlantic),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof heavy duty,15,kVA,4300000,4300000,Jiji seller (Unknown),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Lister 15kVA (Perkins soundproof),15,kVA,4900000,4900000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Yamaha 15.5kVA diesel,15,kVA,2100000,2100000,Jiji seller (Unknown),Jiji,screenshots/jiji_gen_13_e814cd25.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,1425000,1425000,Jiji seller (Lagos Alimosho),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA heavy,15,kVA,4200000,4200000,Jiji seller (Lagos Apapa),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA rated,15,kVA,4200000,4200000,Jiji seller (Lagos Amuwo-Odofin),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,6000000,6000000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4950000,4950000,Jiji seller (Lagos),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA latest model,15,kVA,4900000,4900000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof 3-phase,15,kVA,3600000,3600000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Yamaha 15kVA soundproof,15,kVA,2500000,2500000,Jiji seller (Jigawa),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4900000,4900000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA standby,15,kVA,4900000,4900000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_14_70e41558.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA made in England,15,kVA,7950000,7950000,Jiji seller (Rivers Port Harcourt),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA backup,15,kVA,1400000,1400000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4800000,4800000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,15kVA Perkins soundproof set,15,kVA,4000300,4000300,Jiji seller (Lagos Ifako-Ijaiye),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,5800000,5800000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Yamaha EDL15000SE,15,kVA,2350000,2350000,Jiji seller (Rivers Ikwerre),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,5500000,5500000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA premium,15,kVA,5000000,5000000,Jiji seller (Rivers Port Harcourt),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Basic 1115 + 15kVA alternator,15,kVA,1730000,1730000,Jiji seller (Unknown),Jiji,screenshots/jiji_gen_15_1fd9adf6.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent,15,kVA,1400000,1400000,Jiji seller (Enugu),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,1390000,1390000,Jiji seller (Oyo Ibadan),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent,15,kVA,1400000,1400000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4950000,4950000,Jiji seller (Delta),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA Lister,15,kVA,5600000,5600000,Jiji seller (Ogun),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,4900000,4900000,Jiji seller (Delta Warri),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,6300000,6300000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Perkins 15kVA,15,kVA,1365000,1365000,Jiji seller (Imo),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,15kVA 1115 coupling diesel,15,kVA,1780000,1780000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Basic diesel 15kVA 1115,15,kVA,1800000,1800000,Jiji seller (Lagos Abule Egba),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Perkins 15kVA silent,15,kVA,1400000,1400000,Jiji seller (Lagos Ajah),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Ultra silent England Perkins 15kVA,15,kVA,5500000,5500000,Jiji seller (Abuja),Jiji,screenshots/jiji_gen_16_aee1bd20.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,FG Wilson 15kVA,15,kVA,2100000,2100000,Jiji seller (Lagos Isolo),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: used; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,5000000,5000000,Jiji seller (Osun),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,Rixuan 15kVA 1115 series,15,kVA,1800000,1800000,Jiji seller (Lagos Ikeja),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Yamaha 15kVA soundproof,15,kVA,2200000,2200000,Jiji seller (Lagos Ojo),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,Basic 15kVA 1115,15,kVA,1810000,1810000,Jiji seller (Lagos Amuwo-Odofin),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new basic; asking price
+2026-11-27,Diesel generator,Perkins 15kVA soundproof,15,kVA,1300000,1300000,Jiji seller (Lagos Maryland),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new compact; asking price
+2026-11-27,Diesel generator,"Perkins 15kVA (prime 15kVA, 12kW)",15,kVA,4200000,4200000,Jiji seller (Lagos Lekki),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new canopy; asking price
+2026-11-27,Diesel generator,1115 engine with 15kVA alternator,15,kVA,1785000,1785000,Jiji seller (Anambra),Jiji,screenshots/jiji_gen_17_fda8a017.jpg,Class: new basic; asking price
+2026-11-27,Petrol generator,SENCI SC30000 20kVA heavy duty petrol,20,kVA,5800000,5800000,Jiji seller (Lagos),Jiji,screenshots/jiji_gen_01_50413b23.jpg,Asking price; new
+2026-11-27,Installed package,"Kasot Power 10kVA hybrid + 15kWh LiFePO4 + 8x600W (4,800W), commercial install",10,kVA,7000000,7000000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_commercial_packages_2026-11-27.jpg,Lagos installation; VAT exclusive; up to 40 kWh/day
+2026-11-27,Installed package,"Kasot Power 12kVA hybrid + 15kWh LiFePO4 + 8x600W (4,800W), commercial install",12,kVA,7500000,7500000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_commercial_packages_2026-11-27.jpg,Lagos installation; VAT exclusive; up to 48 kWh/day; listed as popular
+2026-11-27,Installed package,"Kasot Power 24kVA (2x12kVA hybrid) + 30kWh LiFePO4 + 24x600W (14,400W), 3-phase, commercial install",24,kVA,14000000,14000000,Kasot Power (Lagos),kasotpower.com,screenshots/kasot_commercial_packages_2026-11-27.jpg,Lagos installation; VAT exclusive; up to 96 kWh/day

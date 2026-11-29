@@ -1,0 +1,45 @@
+19.
+
+by customer clusters, as measured by the average hours of supply per day over
+one month. Details of the service level commitments made by PHED to
+customers in various tariff Bands for September 2026 are shown in the
+Appendices.
+
+Monitoring and Evaluation of Compliance with Service Level Commitment
+
+a. The Commission shall continue to leverage technology to directly obtain
+data on the hours of supply on each Band A feeder from the head-end
+system of PHED for near realtime monitoring of service.
+
+b. PHED shall maintain a rapid response team to ensure effective service
+delivery on the committed minimum hours of supply to each service Band,
+commencing with Band A feeders. The team shall continue to ensure timely
+response to customers' complaints, fault clearing and alignment with TCN
+regional teams for effective load management and optimised dispatch to
+respective feeders. PHED shall maintain the dedicated email and contact
+numbers of the service rapid response team for each customer
+cluster/business unit on its website and continue to circulate the same to
+the customers vide bulk SMS and social media handles.
+
+c. PHED is obligated to publish daily on its website a rolling 7-day average
+daily hours of supply on each Band A feeder no later than 10:00 am of
+the next day.
+
+d. Where PHED fails to deliver on the committed level of service on a Band A
+feeder for consecutive two days, PHED shall, on the next day by 10.00
+am, publish on its website an explanation of the reasons for the failure and
+update the affected customers on the timeline for restoration of service to
+the committed service level.
+
+e. Where PHED fails to meet the committed service level to a Band A feeder
+for seven (7) consecutive days, the feeder shall be automatically
+downgraded to the recorded level of supply pursuant to the provisions of
+Section 6 of Order No. NERC/2023/003 - “Order on Migration of
+Customers and Compensation for Service Failure under Service-Based
+Tariff Framework”.
+
+f. PHED is mandated to continuously ensure upward migration of customers
+from the lower service Bands to Band A service level in line with the target
+on improvement in quality of service as provided in the Order on Key
+Performance Indicators for PHED issued from time to time by the
+Commission.

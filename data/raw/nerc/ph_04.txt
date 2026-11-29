@@ -1,0 +1,41 @@
+Table 2: Monthly PHED’s Remittance Obligation
+
+Jul 2026 | Aug 2026 | Sep 2026
+
+Head Sub Head Revision Revision | Revision
+§'Million | §'Million | ‘Million
+NEMSF 61 61 61
+3 Meter Acquisition Fund 214 214 214
+3 Unadjusted GenCo Invoice 20,490 20,638 20,342
+2 ZHEPP Invoice 661 705 695
+8 Bilateral Invoice 809 732 722
+: TCN & Admin Services and TIF 2,957 2,959 2,954
+« DisCo 7,736 7,740 7,720
+Total 32,929 33,049 32,708
+Allowed Recovery 22,385 22,385 22,385
+2024 Under/Over Recovery B/F -1,764 -1,764 -1,764
+Tariff Shortfall (Subsidy) 8,780 8,900 8,558
+NBET Adjusted Invoice to PHED 11,710 11,739 11,784
+NEMSF 61 61 61
+8 Meter Acquisition Fund 214 214 214
+5 5 NBET Remittance Obligation 11,710 11,739 11,784
+& 3 ZHEPP Remittance Obligation 661 705 695
+% 3 Bilateral Remittance 809 732 722
+QO | MO Remittance Obligation 2,957 | 2,959 | 2,954
+a DisCo 5,972 5,975 5,956
+Total Distribution 22,385 22,385 22,385
+DisCo Remittance to NBET 100% 100% 100%
+DisCo Remittance to ZHEPP 100% 100% 100%
+DisCo Remittance to MO 100% 100% 100%
+
+12. The waterfall of market revenues during the transitional period shall be in line
+with the following:
+
+a. NBET shall issue energy invoices to PHED net of the applicable tariff
+shortfall approved by the Commission, while MO shall issue the full
+transmission and Admin invoices, and contribution to TIF to PHED at the
+applicable tariff.
+
+b. PHED shall make full settlement (100%) of the market invoices issued by
+MO [including Zungeru Power Plant) and NBET as provided in Table 2
+above.

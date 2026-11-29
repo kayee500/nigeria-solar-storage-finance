@@ -1,0 +1,4 @@
+state,firms,share_on_grid,grid_h_median,grid_h_p25,grid_h_p75,outage_days_week_median,retail_firms,retail_kwh_day_median,retail_fridge_kwh_day_median,retail_open_h_median,gen_kva_median,gen_hours_day_median,gen_cost_month_median,implied_litres_per_hour_small_gen
+Kano,125,0.864,2.0,0.0,5.0,6.0,39,0.99,1.9,15.0,2.0,8.0,15000.0,0.49751243781094523
+Rivers,165,0.8909090909090909,5.0,3.0,8.0,7.0,71,1.98,2.59,11.5,2.0,5.0,10000.0,0.40453074433656955
+All states,1122,0.9073083778966132,4.0,2.0,8.0,7.0,436,1.6,2.06,13.0,2.0,5.0,10000.0,0.40899795501022496

@@ -1,0 +1,49 @@
+18. Service Delivery Commitments
+
+KEDCO shall be held accountable for service deliveries in the YTTS under
+KEDCO, as per commitments made under its Service-Based Tariff proposals.
+These SBT proposals aim to align end-user tariffs with the service level enjoyed
+by customer clusters, as measured by the average number of hours of supply
+per day over one month. Details of the service level commitments made by
+KEDCO to customers in various tariff Bands for Sep 2026 are shown in
+Appendices.
+
+19. Monitoring and Evaluation of Compliance with Service Level Commitment
+
+a. The Commission shall continue to leverage technology to directly obtain
+data on the hours of supply on each Band A feeder from the head-end
+system of KEDCO for near real-time monitoring of service.
+
+b. KEDCO shall maintain a rapid response team to ensure effective service
+delivery on the committed minimum hours of supply to each service Band,
+commencing with Band A feeders. The team shall continue to ensure timely
+response to customers! complaints, fault clearing and alignment with TCN
+regional teams for effective load management and optimised dispatch to
+respective feeders. KEDCO shall maintain the dedicated email and contact
+numbers of the service rapid response team for each customer
+cluster/business unit on its website and continue to circulate the same to
+the customers vide bulk SMS and social media handles.
+
+c. KEDCO is obligated to publish daily on its website a rolling 7-day average
+daily hours of supply on each Band A feeder no later than 10:00 am of
+
+the next day.
+
+d. Where KEDCO fails to deliver on the committed level of service on a Band
+A feeder for consecutive two days, KEDCO shall, on the next day by 10.00
+am, publish on its website an explanation of the reasons for the failure and
+update the affected customers on the timeline for restoration of service to
+the committed service level.
+
+e. Where KEDCO fails to meet the committed service level to a Band A feeder
+for seven (7) consecutive days, the feeder shall be automatically
+downgraded to the recorded level of supply pursuant to the provisions of
+Section 6 of Order No. NERC/2023/003 - “Order on Migration of
+Customers and Compensation for Service Failure under Service-Based
+Tariff Framework”.
+
+f. KEDCO is mandated to continuously ensure upward migration of customers
+from the lower service Bands to Band A service level in line with the target
+on improvement in quality of service as provided in the Order on Key
+Performance Indicators for KEDCO issued from time to time by the
+Commission.

@@ -1,0 +1,43 @@
+Table 2: Monthly EKEDP’s Remittance Obligation
+Jul 2026 | Aug 2026 | Sep 2026
+
+Head Sub Head Revision Revision | Revision
+8 Million | 8! Million | §' Million
+NEMSF 69 69 69
+3 Meter Acquisition Fund 400 400 400
+3 Unadjusted GenCo Invoice 35,732 35,847 35,333
+2 ZHEPP Invoice 1,164 1,240 1,222
+8 Bilateral Invoice 2,913 2,928 2,886
+: TCN & Admin Services and TIF 5,362 5,365 5,356
+a DisCo 14,109 14,121 14,075
+Total 59,747 59,970 59,340
+Allowed Recovery 47,510 47,510 47,510
+2025 Under/Over Recovery B/F 856 -856 856
+Tariff Shortfall (Subsidy) 11,381 11,603 10,974
+NBET Adjusted Invoice to EKEDP 24,351 24,244 24,359
+NEMSF 69 69 69
+9 Meter Acquisition Fund 400 400 400
+5 5 NBET Remittance Obligation 24,351 24,244 24,359
+& 3 ZHEPP Remittance Obligation 1,164 1,240 1,222
+% 3 Bilateral Remittance 2,913 2,928 2,886
+9 ie) MO Remittance Obligation 5,362 5,365 5,356
+a DisCo 13,252 13,264 13,218
+Total Distribution 47,510 47,510 47,510
+DisCo Remittance to NBET 100% 100% 100%
+DisCo Remittance to ZHEPP 100% 100% 100%
+DisCo Remittance to MO 100% 100% 100%
+
+12. The waterfall of market revenues during the transitional period shall be in line
+with the following:
+
+a. NBET shall issue energy invoices to EKEDP net of the applicable tariff
+shortfall approved by the Commission, while MO shall issue the full
+transmission and Admin invoices, and contribution to TIF to EKEDP at the
+applicable tariff.
+
+b. EKEDP shall make full settlement (100%) of the market invoices issued by
+MO (including Zungeru Power Plant) and NBET as provided in Table 2.
+
+c. FGN intervention from budgetary appropriation and other sources for
+funding tariff shortfall shall be applied by NBET to ensure 100% settlement
+of market invoices as issued by generating companies (“GenCos”).

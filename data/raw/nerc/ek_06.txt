@@ -1,0 +1,41 @@
+monthly adjustments of pass-through indices, including inflation rates, NGN/USS
+exchange rates and gas-to-power prices.
+
+17. Inline with the policy direction of the FGN on electricity subsidy, the allowed
+tariffs for Band (A) and Bands (B-E) customer categories in the YTTS under EKEDP
+shall remain frozen at the rates payable since July 2024 and December 2022,
+respectively, subject to further policy direction by the Government.
+Table - 3: Approved Allowed Tariffs (¥/kWh) for EKEDP
+Tariff Class Apr 2024 | May - Jun 2024 | Jul 2024 - Sep 2026
+
+Lifeline 4.00 4.00 4.00
+A - Non-MD 225.00 206.80 209.50
+A-MD1 225.00 206.80 209.50
+A - MD2 225.00 206.80 209.50
+B - Non-MD 61.00 61.00 61.00
+B- MD1 64.07 64.07 64.07
+B - MD2 64.07 64.07 64.07
+C - Non-MD 48.53 48.53 48.53
+C- MDI 52.05 52.05 52.05
+C - MD2 52.05 52.05 52.05
+D - Non-MD 32.48 32.48 32.48
+D- MDI 43.27 43.27 43.27
+D-MD2 43.27 43.27 43.27
+E - Non-MD 32.44 32.44 32.44
+E- MD1 43.27 43.27 43.27
+E - MD2 43.27 43.27 43.27
+
+18. Service Delivery Commitments
+
+EKEDP shall be held accountable for service delivery in accordance with the
+commitments made under its Service-Based Tariff proposals. These SBT proposals
+aim to align end-user tariffs with the service level enjoyed by customer clusters, as
+measured by the average number of hours of supply per day over one month.
+Details of the service level commitments made by EKEDP to customers in various
+tariff Bands for September 2026 are shown in Appendices.
+
+19. Monitoring and Evaluation of Compliance with Service Level Commitment
+
+a. The Commission shall continue to leverage technology to directly
+obtain data on the hours of supply on each Band A feeder from the head-
+end system of EKEDP for near real-time monitoring of service.

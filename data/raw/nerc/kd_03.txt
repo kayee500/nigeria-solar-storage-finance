@@ -1,0 +1,43 @@
+carrying forward of the over- or under-recovery of 2025 revenue, effective in
+April 2026, for final recovery over a period of 9 months (May - December
+2026).
+
+10. Summary of Underlying Assumptions and Results
+
+Table 1 below presents the summary of the review indices adopted in this
+Order.
+
+Table - 1: Key Revenue Requirement Review Indices/Assumptions for KEDCO
+
+Jul Aug Sep
+
+Parameter Unit 2026 | 2026 2026
+Loss Target % 3.40% | 3.40% | 17.45%
+Nigerian Inflation % 3.40% | 3.40% | 15.4%
+
+US Inflation % 3.40% | 3.40% | 3.4%
+Exchange Rate §/S 1379.1 | 1389.1 | 1369.5
+
+Gas Supply and Transportation Cost |$/MMBTU| 3.39 | 3.39 3.39
+
+Transmission Loss Factor % 7.00% | 7.00% | 7.00%
+Energy Delivered to DisCo GWh/Year| 2,325 | 2,299 | 2,307
+Energy Delivered to DisCo MWh/h 265 262 263
+
+Generation Cost 8/kWh 101.2 | 101.8 | 100.3
+
+Transmission & Admin Cost and TIF /kWh 13.7 13.7 13.6
+
+Cost-Reflective Tariff s/kWh 185.8 | 186.4 | 184.5
+
+Allowed Tariff 8/kWh 122.4 | 122.4 | 122.4
+
+Monthly Tariff Shortfall (Subsidy) §’ Million | 10,139 | 10,128] 9,867
+
+11. KEDCO’s Remittance Obligation
+
+Pursuant to the Federal Government's commitment to fund the revenue gap
+arising from the difference between cost-reflective tariffs approved by the
+Commission and the allowed recovery during the transition to cost-reflective
+tariffs, KEDCO shall settle its market invoices under the DisCo Remittance
+Obligation thresholds as provided in Table 2.

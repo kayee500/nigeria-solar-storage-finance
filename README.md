@@ -1,0 +1,52 @@
+# Solar-plus-storage versus backup generators for Nigerian firms
+
+Code and data for the paper *Replacing backup generators with solar-plus-storage in Nigerian firms:
+Currency risk, the cost of capital and financing design* (John et al., manuscript in preparation).
+
+The model compares a firm that runs a petrol or diesel generator when the grid is off with the same
+firm after it installs a solar-plus-storage package. It covers a small shop, a clinic and a
+supermarket in Lagos, Kano and Port Harcourt, values the switch in nominal naira at a market-based
+cost of equity, simulates 10,000 joint paths of the exchange rate and the dollar price of fuel, and
+compares five financing routes (cash, naira loan, US dollar loan, and pay-to-own contracts with a
+naira-fixed or dollar-linked fee).
+
+## How to reproduce
+
+```
+pip install -r requirements.txt
+./run_all.sh
+```
+
+Results are written to `results/` and figures to `figures/`. A full run takes a few minutes.
+
+## Structure
+
+| Path | Content |
+|---|---|
+| `src/model.py` | Hourly dispatch, cash flows, cost of capital, financing and Monte Carlo functions |
+| `src/run_case.py` | Runs one firm in one city for all financing routes |
+| `src/cases.py` | Definitions of the nine cases and base results |
+| `src/sensitivity_nine.py`, `src/sizing_and_grid.py`, `src/grid_curve.py` | Robustness, sizing and grid-quality tests |
+| `src/enterprise_survey.py`, `src/peoplesun.py`, `src/calibrated_grid.py` | Survey evidence on grid supply and survey-based grid hours |
+| `src/emissions.py` | Emissions avoided |
+| `src/figures.py` | Figures |
+| `data/raw/` | Source data (see below) |
+| `data/processed/` | Cleaned inputs used by the model |
+| `results/` | All results as CSV files |
+
+## Data sources
+
+| Data | Source | Included |
+|---|---|---|
+| Official exchange rate; Treasury bill and maximum lending rates | Central Bank of Nigeria | Yes |
+| Monthly petrol and diesel prices by state, 2015 to 2026 | National Bureau of Statistics | Yes |
+| Hourly irradiance and temperature, 2020 to 2025 | NASA POWER | Yes |
+| Band B tariffs | NERC September 2026 supplementary orders (text extracts) | Text only |
+| Equipment prices | Online listings and supplier price lists, November 2026 | Price log only |
+| Country risk premium | Damodaran, January 2026 | Parsed table only |
+| Enterprise Survey, Nigeria 2025, firm-level file | World Bank Enterprise Surveys | **No** (licence does not allow redistribution; free on registration at enterprisesurveys.org; save as `data/raw/es_microdata/Nigeria-2025-full-data.dta`) |
+| PeopleSuN enterprise survey, 2021 | Harvard Dataverse, doi:10.7910/DVN/GTNEJD | **No** (download and place in `data/raw/peoplesun/`) |
+
+## Licence
+
+Code: MIT licence. Data remain under the terms of their original publishers.

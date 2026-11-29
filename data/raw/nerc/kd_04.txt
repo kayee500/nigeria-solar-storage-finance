@@ -1,0 +1,41 @@
+Table 2: Monthly KEDCO’s Remittance Obligation
+
+July 2026 | Aug 2026 | Sep 2026
+
+Head Sub Head Revision Revision | Revision
+8 Million | 8! Million | 8" Million
+NEMSF 72 71 71
+3 Meter Acquisition Fund 190 187 188
+3 Unadjusted GenCo Invoice 18,986 18,824 18,627
+2 ZHEPP Invoice 627 668 659
+8 Bilateral Invoice 0 0 0
+: TCN & Admin Services and TIF 2,645 2,617 2,622
+o~ DisCo 7,188 7,108 7,121
+Total 29,708 29,476 29,289
+Allowed Recovery 19,570 19,348 19,422
+2024 Under/Over Recovery B/F 555 555 -555
+Tariff Shortfall (Subsidy) 9,583 9,573 9,312
+NBET Adjusted Invoice to KEDCO 9,403 9,252 9,316
+NEMSF 72 71 71
+8 Meter Acquisition Fund 190 187 188
+5 5 NBET Remittance Obligation 9,403 9,252 9,316
+€ S ZHEPP Remittance Obligation 627 668 659
+% 3 Bilateral Remittance 0 0 0
+g ° MO Remittance Obligation 2,645 2,617 2,622
+a DisCo 6,633 6,553 6,566
+Total Distribution 19,570 19,348 19,422
+DisCo Remittance to NBET 100% 100% 100%
+DisCo Remittance to ZHEPP 100% 100% 100%
+DisCo Remittance to MO 100% 100% 100%
+
+12. The waterfall of market revenues during the transitional period shall be in line
+with the following:
+
+a. NBET shall issue energy invoices to KEDCO net of the applicable tariff
+shortfall approved by the Commission, while MO shall issue the full
+transmission and Admin invoices, and contribution to TIF to KEDCO at the
+applicable tariff.
+
+b. KEDCO shall make full settlement (3.40%) of the market invoices issued by
+MO (including Zungeru Power Plant) and NBET as provided in Table 2
+above.

@@ -1,0 +1,49 @@
+Appendix - 1: EKEDP’s Customer Classifications
+
+New Tariff
+
+Service Bands Class Description
+an Life-Line customers with energy consumption of not more
+Lifeline Rl than 50kWh/month
+Customers with single or three-phase connections located
+A AolNanil within Band-A Service Level Feeders
+‘Minimum of
+Cena A-MD1 Customers with LY Maximum Demand connection located
+within Band-A Service Level Feeders
+A-MD2 Customers with MV/HV Maximum Demand (11/33kV)
+~ connection located within Band - A Service Level Feeders
+A - Special Customers under a special supply agreement
+Customers with single or three-phase connections located
+B - Non-MD within Band-B Service Level Feeders
+B
+7 f B-MD1 Customers with LY Maximum Demand connection located
+ae , - within Band-B Service Level Feeders
+rs/day
+B-MD2 Customers with MV/HV Maximum Demand (11/33kV)
+connection located within Band - B Service Level Feeders
+Customers with single or three-phase connections located
+Coen within Band-C Service Level Feeders
+Cc
+rece f C-MD1 Customers with LV Maximum Demand connection located
+t sare within Band-C Service Level Feeders
+rs/day
+C-MD2 Customers with MV/HV Maximum Demand (11/33kV)
+connection located within Band - C Service Level Feeders
+Customers with single or three-phase connections located
+D - Non-MD within Band-D Service Level Feeders
+D
+Mini f D-MD1 Customers with LV Maximum Demand connection located
+rN ) within Band-D Service Level Feeders
+rs/day
+D-MD2 Customers with MV/HV Maximum Demand (11/33kV)
+connection located within Band - D Service Level Feeders
+Customers with single or three-phase connections located
+E - Non-MD within Band-E Service Level Feeders
+E
+we fi E-MD1 Customers with LY Maximum Demand connection located
+Chia ) within Band-E Service Level Feeders
+rs/day
+E-MD2 Customers with MV/HV Maximum Demand (11/33kV)
+
+connection located within Band-E Service Level Feeders
+

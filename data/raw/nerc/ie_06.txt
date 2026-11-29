@@ -1,0 +1,30 @@
+shall remain frozen at the rates payable since August 2024 and December
+2022, respectively, subject to further policy direction by the Government.
+
+Table - 3: Approved Allowed Tariffs (¥/kWh) for the YTTS under IE
+Tariff Class Apr 2024 | May - Jul 2024 | Aug 2024 - Sep 2026
+
+Lifeline 4.00 4.00 4,00
+A - Non-MD 225.00 206.80 209.50
+A-MD1 225.00 206.80 209.50
+A - MD2 225.00 206.80 209.50
+A - MD2 Special 225.00 206.80 209.50
+B - Non-MD 62.48 62.48 62.48
+B- MD1 63.17 63.17 63.17
+B - MD2 69.75 69.75 69.75
+C - Non-MD 45.80 45.80 45.80
+C-MD1 50.03 50.03 50.03
+C - MD2 53.41 53.41 53.41
+D - Non-MD 31.24 31.24 31.24
+D-MD1 45.29 45.29 45.29
+D-MD2 45.29 45.29 45.29
+E - Non-MD 31.24 31.24 31.24
+E-MD1 45.29 45.29 45.29
+E - MD2 45.29 45.29 45.29
+
+18. Service Delivery Commitments
+
+IE shall be held accountable for service deliveries in the YTTS under IE, as per
+commitments made under its Service-Based Tariff proposals. These SBT
+proposals aim to align end-user tariffs in proportion to the service level enjoyed
+by customer clusters, as measured by the average hours of supply per day over

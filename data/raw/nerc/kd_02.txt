@@ -1,0 +1,47 @@
+d. Customers Load Allocation: Considering the periodic reports from KEDCO
+and pursuant to Section 10(c) of the May 2024 Supplementary Order to
+MYTO 2024 mandating KEDCO to continuously ensure upward migration
+of customers from lower Bands to Band A service level, a target of 3.40%
+load allocation to Band A and 85% to Bands A-C by KEDCO are adopted.
+
+e. Available Generation Capacity: Considering the periodic reports from the
+System Operator and the need for an adequate energy offtake by KEDCO
+to cater for the revision of the customers' load allocation targets above and
+ensure quality service, a projection of an average offtake of 265MWh/h
+by KEDCO is adopted.
+
+f. Wholesale Gas to Power Prices: The review adopts the underlisted
+benchmarks established by the Nigerian Midstream and Downstream
+Petroleum Regulatory Authority (“NMDPRA”) in line with the Petroleum
+Industry Act (“PIA”) 2021:
+
+i. The gas-to-power price of US$2.18/MMBTU based on the revised
+benchmark price by NMDPRA in May 2026 in compliance with Section
+167 of the PIA.
+
+ii. An interim Shrinkage Factor (“SF”) of 3.40% as established by
+NMDPRA pending the deployment of a model that will automatically set
+the SF on the gas network.
+
+iii. A wholesale levy of 3.40% on the cost of gas earmarked for the
+Midstream and Downstream Gas Infrastructure Fund (“MDGIF”) as
+established by NMDPRA in compliance with Section 52(7) of the PIA.
+
+iv. The contracted gas supply and transportation prices outside Domestic
+Gas Delivery Obligation quantities are based on effective Gas Sale
+Agreements (“GSAs”) approved by the Commission.
+
+v. Benchmark Gas Transportation tariff of US$1.13/MMBTU based on
+the revised benchmark price by NMDPRA in January 2026.
+
+g. Transmission Infrastructure Fund: Pursuant to the NERC Order on PIP for
+the Transmission Company of Nigeria Plc (“TCN”) and the Nigerian
+Independent System Operator (“NISO”) 2025, a provision of $2.17/kWh
+of the projected on-grid energy delivered to KEDCO was considered as
+the contribution towards the build-up of the TIF.
+
+Carrying Forward of Over/Under Recovery of 2025 Revenue
+
+Pursuant to the retroactive review of the 2025 revenue requirement for KEDCO
+in April 2026, following the availability of the final market data and actual
+macroeconomic indices estimate for 2025, the Commission approved the

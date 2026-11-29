@@ -1,0 +1,50 @@
+DETERMINATION OF IE’S REVENUE REQUIREMENT, ALLOWED RECOVERY,
+AND REMITTANCE OBLIGATION
+
+6. Pursuant to the Tariff Review Application by IE on 6 July 2023, NERC approved
+MYTO-2024 effective from 1“ January 2024. The Order, among others:
+
+a. Restated IE’s Performance Improvement Plan (“PIP”) and approved a
+revised 5-year CAPEX provision to finance planned CAPEX projects. The
+Order further applied regulatory adjustments to the verified historical
+investments of IE.
+
+b. Approved a reset of the baseline ATC&C loss level to a new target
+considered to be fair and reasonable given current operating conditions
+and comparable benchmarks within and outside the Nigerian Electricity
+Supply Industry (“NESI”).
+
+c. Revised relevant assumptions for the forecast of revenue requirements,
+allowed recovery and remittance obligations for the period 2024 - 2027.
+
+7. Pursuant to Section 23 of the MYTO-2024, the Commission has been issuing
+the monthly Supplementary Orders to MYTO-2024 to reflect changes in the
+passthrough indices (not within the control of licensees), including inflation
+rates, N/USS exchange rate, available generation capacity and gas price for
+the revision of IE’s revenue requirements, allowed recovery and remittance
+obligations.
+
+BASIS FOR THE REVIEW
+
+8. Minor Review Indices
+
+The underlisted indices with potential impact on electricity rates were considered
+to revise IE’s revenue requirements and associated remittance obligations:
+
+a. Exchange Rate: The Naira/US Dollar exchange rate of 81,369.48/US$1
+has been adopted for September 2026; this has been determined by
+adding a 1% transaction cost to the average foreign exchange rate of
+$1,355.92 during the period of 1" - 26 August 2026 as obtained from
+the website of the Central Bank of Nigeria (“CBN”) in line with the MYTO
+methodology.
+
+b. Nigerian Inflation Rate: The Nigerian inflation rate of 15.43% for July
+2026, published by the National Bureau of Statistics (“NBS”), is applied
+to revise the Nigerian inflation rate projection for 2026.
+
+c. US Inflation Rate: Based on the data published by the United States Bureau
+of Labour Statistics (http://www.bls.gov), the US inflation rate of 3.40%
+for July 2026 is applied to revise the US Inflation rate projection for 2026.
+
+d. Customers Load Allocation: Considering the periodic reports from IE and
+pursuant to Section 10(c) of the April 2024 Supplementary Order to MYTO

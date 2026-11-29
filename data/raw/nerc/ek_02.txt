@@ -1,0 +1,46 @@
+c. US Inflation Rate: Based on the data published by the United States
+Bureau of Labour Statistics (nttp://www.bls.gov), the US inflation rate of 3.40%
+for July 2026 is applied to revise the US Inflation rate projection for 2026.
+
+d. Customers Load Allocation: Considering the periodic reports from
+EKEDP and pursuant to Section 10(c) of the May 2024 Supplementary
+Order to MYTO 2024 mandating EKEDP to continuously ensure upward
+migration of customers from lower Bands to Band A service level, a target
+of 55% load allocation to Band A and 93% to Bands A-C by EKEDP are
+adopted, effective July 2026.
+
+e. Available Generation Capacity: Considering the periodic reports from
+the System Operator and the need for an adequate energy offtake by
+EKEDP to cater for the revision of the customers' load allocation targets
+above and ensure quality service, a projection of an average offtake of
+539MWh/h by EKEDP is adopted.
+
+f. Wholesale Gas to Power Prices: The review adopts the underlisted
+benchmarks established by the Nigerian Midstream and Downstream
+Petroleum Regulatory Authority (“NMDPRA”) in line with the Petroleum
+Industry Act (“PIA”) 2021:
+
+i. The gas-to-power price of US$2.18/MMBTU based on the
+revised benchmark price by NMDPRA in May 2026 in compliance with
+Section 167 of the PIA.
+
+ii. An interim Shrinkage Factor (“SF”) of 3% as established by
+NMDPRA pending the deployment of a model that will automatically set
+the SF on the gas network.
+
+iii. | A wholesale levy of 0.5% on the cost of gas earmarked for the
+Midstream and Downstream Gas Infrastructure Fund (“MDGIF”) as
+established by NMDPRA in compliance with Section 52(7) of the PIA.
+
+iv. The contracted gas supply and transportation prices outside
+Domestic Gas Delivery Obligation quantities are based on effective
+Gas Sale Agreements (“GSAs”) approved by the Commission.
+
+v. Benchmark Gas Transportation tariff of US$1.13/MMBTU
+based on the revised benchmark price by NMDPRA in January 2026.
+
+g. Transmission Infrastructure Fund: Pursuant to the NERC Order on PIP
+for the Transmission Company of Nigeria Plc (“TCN”) and the Nigerian
+Independent System Operator (“NISO”) 2025, a provision of $2.17/kWh
+of the projected on-grid energy delivered to EKEDP was considered as the
+contribution towards the build-up of the TIF.
