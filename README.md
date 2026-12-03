@@ -2,8 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24801601.svg)](https://doi.org/10.5281/zenodo.24801601)
 
-Code and data for the paper *Priced in dollars, paid in naira: Currency risk, the cost of capital and
-solar-plus-storage for Nigerian firms after fuel subsidy removal* (John et al., manuscript submitted).
+Code and data for the paper *Priced in dollars, paid in naira: Currency risk, cost of capital and solar-plus-storage for Nigerian firms after fuel subsidy removal* (John et al., manuscript submitted).
 
 The model compares a firm that runs a petrol or diesel generator when the grid is off with the same
 firm after it installs a solar-plus-storage package. It covers a small shop, a clinic and a
