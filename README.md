@@ -54,7 +54,7 @@ Results are written to `results/` and figures to `figures/`. A full run takes a 
 
 ## How to cite the code
 
-> John, K. S., et al. (2026). *Solar-plus-storage versus backup generators for Nigerian firms: code and processed
+> John, K. S., Agboyi, O., & Biala, M. I. (2026). *Solar-plus-storage versus backup generators for Nigerian firms: code and processed
 > results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.[to be added on release]
 
 Please also cite the manuscript if you use this code.
