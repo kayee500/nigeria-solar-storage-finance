@@ -1,5 +1,7 @@
 # Solar-plus-storage versus backup generators for Nigerian firms
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24801601.svg)](https://doi.org/10.5281/zenodo.24801601)
+
 Code and data for the paper *Priced in dollars, paid in naira: Currency risk, the cost of capital and
 solar-plus-storage for Nigerian firms after fuel subsidy removal* (John et al., manuscript submitted).
 
@@ -55,7 +57,7 @@ Results are written to `results/` and figures to `figures/`. A full run takes a 
 ## How to cite the code
 
 > John, K. S., Agboyi, O., & Biala, M. I. (2026). *Solar-plus-storage versus backup generators for Nigerian firms: code and processed
-> results* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.[to be added on release]
+> results* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24801601
 
 Please also cite the manuscript if you use this code.
 

@@ -36,13 +36,13 @@ fig.tight_layout(); save(fig, 'Figure_1')
 
 # ---- Figure 2: value under the two appraisal methods
 d = pd.read_csv('results/nine_cases.csv')
-fig, ax = plt.subplots(figsize=(7.2, 3.2))
-y = np.arange(len(d))[::-1]; h = 0.36
-ax.barh(y + h / 2, d.npv_usd_benchmark_ngn / 1e6, h, color='#b6d5f8', edgecolor='white', lw=1, label='US-dollar method (8% dollar discount rate, no currency risk)')
+fig, ax = plt.subplots(figsize=(7.2, 4.4))
+y = np.arange(len(d))[::-1]; h = 0.38
+ax.barh(y + h / 2, d.npv_usd_benchmark_ngn / 1e6, h, color='#b6d5f8', edgecolor='white', lw=1, label='Dollar method (8% dollar discount rate, no currency risk)')
 ax.barh(y - h / 2, d.npv_det_cash / 1e6, h, color='#2370cd', edgecolor='white', lw=1, label='Naira method (29.4% naira cost of equity, expected depreciation)')
 for yi, a, b in zip(y, d.npv_usd_benchmark_ngn / 1e6, d.npv_det_cash / 1e6):
     ax.text(a + 1, yi + h / 2, f'{a:.1f}', va='center', fontsize=7, color=INK2)
-    ax.text(b + 1, yi - h / 2, f'{b:.1f}  ({a / b:.1f}x)', va='center', fontsize=7, color=INK)
+    ax.text(b + 1, yi - h / 2, f'{b:.1f}  ({a / b:.1f}×)', va='center', fontsize=7, color=INK)
 ax.set_yticks(y); ax.set_yticklabels(d.firm); ax.grid(axis='y', visible=False)
 ax.set_xlabel('Net present value of switching, million naira (cash purchase)')
 ax.legend(loc='lower center', bbox_to_anchor=(0.45, 1.0), fontsize=7.5, ncol=1)
